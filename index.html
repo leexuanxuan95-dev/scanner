@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan Vault — Private, on-device PDF scanner & OCR</title>
+<meta name="description" content="The grown-up PDF scanner for iPhone. Full OCR, signatures, AES-256 encryption — 100% on-device. No account, no upload, no countdown timers.">
+<style>
+  :root { color-scheme: light dark; --accent: #0a85ff; --bg: #ffffff; --fg: #111418; --muted: #5d6470; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0c1018; --fg: #f1f3f6; --muted: #99a0ad; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 2.4rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 16px; }
+  h2 { font-size: 1.5rem; margin-top: 48px; letter-spacing: -0.01em; }
+  p.lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 32px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .cta { display: inline-block; padding: 14px 22px; background: var(--accent); color: #fff; border-radius: 12px; text-decoration: none; font-weight: 600; }
+  .nav { margin-top: 48px; display: flex; gap: 16px; flex-wrap: wrap; }
+  .nav a { color: var(--accent); text-decoration: none; }
+  .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; background: rgba(10,133,255,0.12); color: var(--accent); font-size: 0.8rem; font-weight: 600; }
+  footer { font-size: 0.85rem; color: var(--muted); margin-top: 64px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="pill">iPhone · iPad · Apple Watch</span>
+  <h1>Scan Vault</h1>
+  <p class="lead">A grown-up PDF scanner that stays on your iPhone. VisionKit scanning, on-device OCR across 11 languages, Apple Pencil signatures, AES-256 PDF encryption. No account. No upload. No countdown timers.</p>
+  <a class="cta" href="#">Coming soon on the App Store</a>
+
+  <h2>Why Scan Vault</h2>
+  <ul>
+    <li>VisionKit edge detection + Core Image filters (auto / color / grayscale / B&W)</li>
+    <li>Apple Vision OCR rev 3, 11 languages including Chinese, Japanese, Korean</li>
+    <li>Full-text search across every scan (Pro)</li>
+    <li>Apple Pencil signatures + PDF annotation (Pro)</li>
+    <li>AES-256 PDF password encryption (Pro+)</li>
+    <li>Receipt auto-extract + business cards → Contacts (Pro+)</li>
+    <li>iCloud Drive sync (visible to Files.app)</li>
+    <li>Recent Scans widget + Siri "Scan a document"</li>
+  </ul>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't run servers. The binary makes zero network calls to anything we own.</li>
+    <li>We don't include third-party SDKs. Verifiable with <code>otool -L</code>.</li>
+    <li>We don't track. Privacy Nutrition Label: <em>every</em> category Data Not Collected.</li>
+    <li>We don't pull dark patterns. No countdown timers, no hidden close buttons, no paywall on first launch.</li>
+  </ul>
+
+  <h2>Pricing</h2>
+  <ul>
+    <li>Free — 5 active documents, full scan + PDF export, no watermark.</li>
+    <li>Pro — $4.99 / month or $29.99 / year. 7-day free trial.</li>
+    <li>Pro+ — $9.99 / month or $59.99 / year. 14-day free trial.</li>
+  </ul>
+
+  <div class="nav">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="eula.html">Terms / EULA</a>
+    <a href="support.html">Support</a>
+  </div>
+
+  <footer>© 2026 Atrium. Made by Zhang Jiahao.</footer>
+</main>
+</body>
+</html>
